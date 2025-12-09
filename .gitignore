@@ -1,0 +1,78 @@
+####################################
+# Global Node / TypeScript ignores
+####################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+####################################
+# Environment files
+####################################
+
+.env.local
+.env.development
+.env.production
+.env.test
+
+####################################
+# Build artifacts
+####################################
+dist/
+build/
+out/
+.next/
+.cache/
+.tmp/
+
+####################################
+# OS Files
+####################################
+.DS_Store
+Thumbs.db
+
+####################################
+# Logs
+####################################
+logs/
+*.log
+
+####################################
+# Coverage
+####################################
+coverage/
+*.lcov
+
+####################################
+# Vite / React
+####################################
+.vite/
+simulation-page/dist/
+
+####################################
+# Server-specific
+####################################
+server/node_modules/
+server/dist/
+server/*.log
+
+####################################
+# SDK-specific
+####################################
+feature-flag-sdk/dist/
+feature-flag-sdk/node_modules/
+
+####################################
+# Simulation page
+####################################
+simulation-page/node_modules/
+simulation-page/.vite/
+simulation-page/.env
+simulation-page/.tsbuildinfo
+
+####################################
+# Postman
+####################################
+.postman/
